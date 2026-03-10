@@ -1,0 +1,5 @@
+certifi
+cryptography
+lxml
+requests
+signxml

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local runtime data
+send_logs/
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Certificates and keys
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+
+# Local environment/config
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+Thumbs.db

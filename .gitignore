@@ -12,6 +12,8 @@ data/
 *.db
 *.sqlite
 *.sqlite3
+schemas_esocial/
+esocial_tool/schemas_esocial/
 
 # Certificates and keys
 *.pfx
